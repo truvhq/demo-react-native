@@ -1,6 +1,6 @@
 import React from 'react';
 
-import {View} from 'react-native';
+import {StyleSheet, Text, View} from 'react-native';
 
 import {Field, FieldSet} from '../../components/Field';
 import {Header} from '../../components/Header';
@@ -23,6 +23,10 @@ export const SettingsScreen = () => {
     <Layout>
       <View>
         <Header>Settings</Header>
+        <Text style={styles.warning}>
+          Demo only. A real app must never contain Truv API keys or ask users
+          for them: keep the keys on your backend.
+        </Text>
         <SegmentedControlTab
           values={['Prod', 'Stage', 'Dev']}
           onTabPress={value => setBackend(backendValues[value])}
@@ -63,3 +67,15 @@ export const SettingsScreen = () => {
     </Layout>
   );
 };
+
+const styles = StyleSheet.create({
+  warning: {
+    marginHorizontal: 16,
+    marginBottom: 16,
+    padding: 12,
+    borderRadius: 8,
+    backgroundColor: '#FFF4E5',
+    color: '#663C00',
+    fontSize: 14,
+  },
+});
