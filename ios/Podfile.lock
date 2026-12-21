@@ -77,7 +77,6 @@ PODS:
     - React-cxxstableapi
   - React-callinvoker/callinvokerUmbrella (0.88.1):
     - React-cxxstableapi
-  - React-Codegen (0.1.0)
   - React-Core (0.88.1):
     - React-Core-prebuilt
     - React-Core/Default (= 0.88.1)
@@ -2205,13 +2204,8 @@ PODS:
     - Yoga
   - SocketRocket (0.7.1):
     - ReactNativeDependencies
-  - truv-react-native (4.5.0):
-    - RCT-Folly
-    - RCTRequired
-    - RCTTypeSafety
-    - React-Codegen
+  - truv-react-native (5.0.0-rc.1):
     - React-Core
-    - ReactCommon/turbomodule/core
   - Yoga (0.0.0):
     - React-Core-prebuilt
 
@@ -2314,10 +2308,6 @@ DEPENDENCIES:
   - SocketRocket (from `build/rndeps-facades/SocketRocket`)
   - "truv-react-native (from `../node_modules/@truv/react-native`)"
   - Yoga (from `build/rncore-facades/Yoga`)
-
-SPEC REPOS:
-  trunk:
-    - React-Codegen
 
 EXTERNAL SOURCES:
   AsyncStorage:
@@ -2534,7 +2524,6 @@ SPEC CHECKSUMS:
   React: 137135ec8ba49581ff298b915372f8d37cc9ad73
   React-bridging: 48b96b1b423710103381dd90478513fff84456c4
   React-callinvoker: 8eb02682e7fc3ddc0e25a8d96eb5733c367436e8
-  React-Codegen: 4b8b4817cea7a54b83851d4c1f91f79aa73de30a
   React-Core: 4cce9d3d50bd1544f33379cde3ae22175f6a1bcb
   React-Core-prebuilt: dbd0bf94bbe1a1714bd4e27bc4f1bf33c02bb7b3
   React-CoreModules: c96f14c068269b233fcabc8add64963132a371a2
@@ -2613,7 +2602,7 @@ SPEC CHECKSUMS:
   RNSVG: 0851af4352d2e692b44aada9dd7a1d361c18fcfc
   RNWorklets: c05b04d721cccc1d44182425cd09efeddb6b1bbe
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
-  truv-react-native: 744ec81d01b05c59e9af861f4ef2c542bf9d0b6c
+  truv-react-native: ab3decb9c9a7323c44781e1856c586f9c1896fbf
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
 PODFILE CHECKSUM: a591e1248da266d766b48ca123b169894f71e69f
