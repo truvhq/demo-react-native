@@ -2204,7 +2204,7 @@ PODS:
     - Yoga
   - SocketRocket (0.7.1):
     - ReactNativeDependencies
-  - truv-react-native (5.0.0-rc.1):
+  - truv-react-native (5.0.0):
     - React-Core
   - Yoga (0.0.0):
     - React-Core-prebuilt
@@ -2602,7 +2602,7 @@ SPEC CHECKSUMS:
   RNSVG: 0851af4352d2e692b44aada9dd7a1d361c18fcfc
   RNWorklets: c05b04d721cccc1d44182425cd09efeddb6b1bbe
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
-  truv-react-native: ab3decb9c9a7323c44781e1856c586f9c1896fbf
+  truv-react-native: c87077b444945e7a6a7c631768161d21c5766a62
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
 PODFILE CHECKSUM: a591e1248da266d766b48ca123b169894f71e69f
